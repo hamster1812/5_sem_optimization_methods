@@ -1,0 +1,119 @@
+{
+    "description": "Вариант 4",
+    "stages": "3",
+    "initial_state": {
+        "asset_1": "100",
+        "asset_2": "800",
+        "deposit": "400",
+        "money": "600"
+    },
+    "assets": {
+        "asset_1": {
+            "name": "Ценные бумаги 1",
+            "package_size": "25",
+            "commission": "0.04",
+            "min_balance": "30"
+        },
+        "asset_2": {
+            "name": "Ценные бумаги 2",
+            "package_size": "200",
+            "commission": "0.07",
+            "min_balance": "150"
+        },
+        "deposit": {
+            "name": "Банковский депозит",
+            "package_size": "100",
+            "commission": "0.05",
+            "min_balance": "100"
+        }
+    },
+    "scenarios": {
+        "1": [
+            {
+                "name": "Благоприятный",
+                "probability": "0.60",
+                "coefficients": {
+                    "asset_1": "1.20",
+                    "asset_2": "1.10",
+                    "deposit": "1.07"
+                }
+            },
+            {
+                "name": "Нейтральный",
+                "probability": "0.30",
+                "coefficients": {
+                    "asset_1": "1.05",
+                    "asset_2": "1.02",
+                    "deposit": "1.03"
+                }
+            },
+            {
+                "name": "Негативный",
+                "probability": "0.10",
+                "coefficients": {
+                    "asset_1": "0.80",
+                    "asset_2": "0.95",
+                    "deposit": "1.00"
+                }
+            }
+        ],
+        "2": [
+            {
+                "name": "Благоприятный",
+                "probability": "0.30",
+                "coefficients": {
+                    "asset_1": "1.40",
+                    "asset_2": "1.15",
+                    "deposit": "1.01"
+                }
+            },
+            {
+                "name": "Нейтральный",
+                "probability": "0.20",
+                "coefficients": {
+                    "asset_1": "1.05",
+                    "asset_2": "1.00",
+                    "deposit": "1.00"
+                }
+            },
+            {
+                "name": "Негативный",
+                "probability": "0.50",
+                "coefficients": {
+                    "asset_1": "0.60",
+                    "asset_2": "0.90",
+                    "deposit": "1.00"
+                }
+            }
+        ],
+        "3": [
+            {
+                "name": "Благоприятный",
+                "probability": "0.40",
+                "coefficients": {
+                    "asset_1": "1.15",
+                    "asset_2": "1.12",
+                    "deposit": "1.05"
+                }
+            },
+            {
+                "name": "Нейтральный",
+                "probability": "0.40",
+                "coefficients": {
+                    "asset_1": "1.05",
+                    "asset_2": "1.01",
+                    "deposit": "1.01"
+                }
+            },
+            {
+                "name": "Негативный",
+                "probability": "0.20",
+                "coefficients": {
+                    "asset_1": "0.70",
+                    "asset_2": "0.94",
+                    "deposit": "1.00"
+                }
+            }
+        ]
+    }
+}
